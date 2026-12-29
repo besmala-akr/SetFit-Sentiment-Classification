@@ -61,4 +61,4 @@ A confusion matrix and error analysis are included in the notebook.
 
 ## Author
 
-Master's project — Text Mining
+AKRICHE Basmala 
